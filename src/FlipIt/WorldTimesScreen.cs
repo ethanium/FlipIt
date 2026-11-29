@@ -96,7 +96,7 @@ namespace ScreenSaver
         internal override void Draw()
         {
             var y = _startingY;
-            foreach (var city in _cities.OrderBy(c => c.CurrentTime))
+            foreach (var city in _cities.OrderByDescending(c => c.CurrentTime))
             {
                 city.RefreshTime(SystemTime.Now);
                 var s = city.DisplayName.PadRight(_maxNameLengthInChars + 2) + FormatTime(city);
