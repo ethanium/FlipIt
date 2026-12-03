@@ -202,3 +202,8 @@ FakesAssemblies/
 
 # Visual Studio 6 workspace options file
 *.opt
+
+# Local secrets
+.env
+.env.*
+!.env.example
